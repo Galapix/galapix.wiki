@@ -3,10 +3,10 @@
 <img src='http://api.flattr.com/button/button-static-50x60.png' align='right' border='0' title='Flattr this' /></a>
 Galapix is a simple zoomable image viewer or browser ([ZUI](http://en.wikipedia.org/wiki/Zooming_user_interface)) that allows you to directly zoom into large collection of tens of thousand of images from tiny thumbnails down to the images original size, modelessly and fluently with short load times and no loss of interactivity. It accomplishes this by keeping a tile cache which stores not only thumbnails for one size, but thumbnails of many different sizes. It can also be used to view gigapixel scale images.
 
-![![](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale3_thumb.jpg)](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale3.jpg)
-![![](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale2_thumb.jpg)](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale2.jpg)
-![![](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale1_thumb.jpg)](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale1.jpg)
-![![](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale0_thumb.jpg)](http://galapix.googlecode.com/svn/trunk/htdocs/images/galapix-scale0.jpg)
+![![](images/galapix-scale3_thumb.jpg)](images/galapix-scale3.jpg)
+![![](images/galapix-scale2_thumb.jpg)](images/galapix-scale2.jpg)
+![![](images/galapix-scale1_thumb.jpg)](images/galapix-scale1.jpg)
+![![](images/galapix-scale0_thumb.jpg)](images/galapix-scale0.jpg)
 
 ## Videos ##
   * [Galapix Video Demonstration](http://de.youtube.com/watch?v=3_3qKawc2DM)
